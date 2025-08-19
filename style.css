@@ -1,0 +1,14 @@
+
+.icecream img{
+     height: 50px;
+    width:50px
+}
+img.slide{
+    height: 700px;
+}
+.ms-5{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -200px;
+}
